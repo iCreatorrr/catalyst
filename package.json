@@ -1,0 +1,57 @@
+{
+  "name": "catalyst",
+  "version": "1.1.0",
+  "description": "The first skill you install after OpenClaw. Transforms your agent from a static chatbot into a self-improving autonomous operator.",
+  "author": "Dan Koff (@dankoff)",
+  "license": "MIT-0",
+  "homepage": "https://github.com/dankoff/catalyst",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dankoff/catalyst.git"
+  },
+  "keywords": [
+    "openclaw",
+    "clawhub",
+    "skill",
+    "agent",
+    "automation",
+    "self-improvement",
+    "monitoring",
+    "onboarding"
+  ],
+  "main": "src/cockroach.js",
+  "scripts": {
+    "test": "bash scripts/generate-scorecard.sh --json > /dev/null && node src/hardware-detector.js > /dev/null && node src/diagnostic-playbook.js --json > /dev/null && echo 'All checks passed'",
+    "scorecard": "bash scripts/generate-scorecard.sh",
+    "scorecard:json": "bash scripts/generate-scorecard.sh --json",
+    "analyze": "node src/observer-analyze.js",
+    "diagnose": "node src/diagnostic-playbook.js",
+    "diagnose:fix": "node src/diagnostic-playbook.js --fix",
+    "workflows": "node src/workflow-composer.js",
+    "proactive": "node src/proactive-scheduler.js",
+    "evolve": "node src/soul-evolver.js",
+    "evolve:dry": "node src/soul-evolver.js --dry",
+    "cockroach": "node src/cockroach.js",
+    "cockroach:once": "node src/cockroach.js --once",
+    "cockroach:install": "bash scripts/cockroach-install.sh",
+    "cockroach:uninstall": "bash scripts/cockroach-install.sh --uninstall",
+    "cockroach:status": "bash scripts/cockroach-status.sh",
+    "hardware": "node src/hardware-detector.js",
+    "telegram:test": "node src/telegram-alert.js --test",
+    "install-category": "bash scripts/install-category.sh",
+    "weekly": "bash scripts/weekly-improvement.sh"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "skill/",
+    "src/",
+    "scripts/",
+    "security/",
+    "templates/",
+    "README.md",
+    "LICENSE",
+    "CONTRIBUTING.md"
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "_meta": {
+    "description": "Catalyst curated skill allowlist. Only skills verified clean via clawhub inspect + install test.",
+    "last_verified": "2026-03-22",
+    "verification_method": "clawhub inspect + VT flag test + description/permissions review",
+    "total_skills": 18,
+    "audit_notes": "Removed 5 skills: market-sentiment (hidden charges), crypto-price-alert (zero-day, no track record), content-rewriter (Chinese-only), news-aggregator (Chinese-only), crypto-portfolio-tracker (Chinese, TRON/ETH/BSC only). Replaced with English, general-purpose, VT-clean alternatives."
+  },
+  "categories": {
+    "morning-briefing": {
+      "skills": [
+        {
+          "slug": "market-morning-brief",
+          "name": "Market Morning Brief",
+          "score": 3.381,
+          "role": "primary",
+          "description": "Daily morning intelligence digest for prediction market traders. Kalshi, Polymarket, crypto.",
+          "owner": "kingmadellc",
+          "created": "2026-03-12",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. Prediction-market focused. English. Active updates."
+        },
+        {
+          "slug": "morning-briefing",
+          "name": "Morning Briefing",
+          "score": 3.718,
+          "role": "secondary",
+          "description": "Personalized morning report with reminders, Notion tasks, and vault summary.",
+          "owner": "lucas-riverbi",
+          "created": "2026-01-29",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. General purpose. English. 2+ months old."
+        },
+        {
+          "slug": "calendar",
+          "name": "Calendar",
+          "score": 3.739,
+          "role": "integration",
+          "description": "Calendar management and scheduling. Create events, manage meetings, sync providers.",
+          "owner": "NDCCCCCC",
+          "created": "2026-02-18",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. General calendar. English. 1+ month old."
+        }
+      ]
+    },
+    "crypto-markets": {
+      "skills": [
+        {
+          "slug": "portfolio-watcher",
+          "name": "Portfolio Watcher",
+          "score": 1.208,
+          "role": "primary",
+          "description": "Monitor stock/crypto holdings, get price alerts, track portfolio performance.",
+          "owner": "jhillin8",
+          "created": "2026-01-25",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. Covers both stock and crypto. English. Oldest skill in list (2+ months). Replaces crypto-portfolio-tracker (Chinese-only) and crypto-price-alert (zero-day)."
+        },
+        {
+          "slug": "market-sentiment-pulse",
+          "name": "Market Sentiment Pulse",
+          "score": 1.190,
+          "role": "secondary",
+          "description": "Aggregates market sentiment for crypto/stock tickers via news and social signals.",
+          "owner": "balkanblbn",
+          "created": "2026-02-28",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. English. No hidden charges. Replaces market-sentiment (charged 0.001 USDT per call)."
+        },
+        {
+          "slug": "market-morning-brief",
+          "name": "Market Morning Brief",
+          "score": 3.381,
+          "role": "integration",
+          "description": "Daily morning intelligence digest with Kalshi, Polymarket, crypto prices.",
+          "owner": "kingmadellc",
+          "created": "2026-03-12",
+          "reviewed": "2026-03-22",
+          "review_notes": "Shared with morning-briefing category. Clean. Covers crypto market briefs."
+        }
+      ]
+    },
+    "content-social": {
+      "skills": [
+        {
+          "slug": "social-media-scheduler",
+          "name": "Social Media Scheduler",
+          "score": 3.899,
+          "role": "primary",
+          "description": "Plan, draft, and organize social media content across platforms.",
+          "owner": "1kalin",
+          "created": "2026-02-13",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. English. General purpose. 1+ month old."
+        },
+        {
+          "slug": "content-repurpose-pro",
+          "name": "Content Repurposer",
+          "score": 2.965,
+          "role": "secondary",
+          "description": "Convert blog to tweets, article to LinkedIn post, create Twitter threads from text.",
+          "owner": "mkpareek0315",
+          "created": "2026-02-22",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. English, multi-platform. Replaces content-rewriter (Chinese social media only)."
+        },
+        {
+          "slug": "trend-watcher",
+          "name": "Trend Watcher",
+          "score": 3.620,
+          "role": "integration",
+          "description": "Monitors GitHub Trending and tech communities for emerging tools in CLI, AI/ML, automation.",
+          "owner": "guogang1024",
+          "created": "2026-02-03",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. Tech-focused trends. English. 1+ month old."
+        }
+      ]
+    },
+    "research-intel": {
+      "skills": [
+        {
+          "slug": "market-research-agent",
+          "name": "Market Research Agent",
+          "score": 3.705,
+          "role": "primary",
+          "description": "Structured market research on any industry, competitor, or opportunity.",
+          "owner": "1kalin",
+          "created": "2026-02-13",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. English. General purpose. Same author as social-media-scheduler."
+        },
+        {
+          "slug": "ai-researcher",
+          "name": "AI Researcher",
+          "score": 3.657,
+          "role": "secondary",
+          "description": "Deep research on any topic with structured analysis, source evaluation, and synthesis.",
+          "owner": "1kalin",
+          "created": "2026-02-13",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. English. General purpose. Same trusted author."
+        },
+        {
+          "slug": "news-summary",
+          "name": "News Summary",
+          "score": 1.242,
+          "role": "integration",
+          "description": "Fetches news from trusted international RSS feeds, creates voice summaries.",
+          "owner": "joargp",
+          "created": "2026-01-06",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. International RSS feeds. English. Oldest reviewed skill (2+ months). Replaces news-aggregator (Chinese-only)."
+        }
+      ]
+    },
+    "email-manager": {
+      "skills": [
+        {
+          "slug": "porteden-email",
+          "name": "PortEden Email",
+          "score": 3.499,
+          "role": "primary",
+          "description": "Secured email management: Gmail, Outlook, Exchange. List, search, read, send, reply, forward, delete.",
+          "owner": "porteden",
+          "created": "2026-02-20",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. Full email management. English. Uses gog-cli. 1+ month old."
+        },
+        {
+          "slug": "email-summary",
+          "name": "Email Summary",
+          "score": 3.501,
+          "role": "secondary",
+          "description": "Fetches recent emails from Gmail and provides concise summaries.",
+          "owner": "bbdyno",
+          "created": "2026-02-02",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. Gmail-focused summaries. English. 1+ month old."
+        },
+        {
+          "slug": "morning-email-rollup",
+          "name": "Morning Email Rollup",
+          "score": 1.083,
+          "role": "integration",
+          "description": "Daily morning rollup of important emails and calendar events with AI-generated summaries.",
+          "owner": "am-will",
+          "created": "2026-01-15",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. Oldest email skill reviewed (Jan 15). Multiple versions (2.1.0). English."
+        }
+      ]
+    },
+    "calendar-tasks": {
+      "skills": [
+        {
+          "slug": "calendar",
+          "name": "Calendar",
+          "score": 3.739,
+          "role": "primary",
+          "description": "Calendar management and scheduling. Create events, manage meetings, sync providers.",
+          "owner": "NDCCCCCC",
+          "created": "2026-02-18",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. Shared with morning-briefing category. General calendar."
+        },
+        {
+          "slug": "meeting-prep",
+          "name": "Meeting Prep",
+          "score": 3.668,
+          "role": "secondary",
+          "description": "Automated meeting preparation and daily commit summaries. Google Calendar + GitHub commits.",
+          "owner": "hougangdev",
+          "created": "2026-01-25",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. English. Integrates Calendar + GitHub. 2+ months old."
+        },
+        {
+          "slug": "task-manager",
+          "name": "Task Manager",
+          "score": 3.446,
+          "role": "integration",
+          "description": "SQLite-based task management with priority, tags, and stats.",
+          "owner": "rare",
+          "created": "2026-03-03",
+          "reviewed": "2026-03-22",
+          "review_notes": "Clean install, no VT flags. Local SQLite storage. English. No external API calls."
+        }
+      ]
+    },
+    "coming-soon": {
+      "_note": "These categories are planned but not yet implemented as golden paths",
+      "code-dev": [],
+      "business-sales": [],
+      "home-life": [],
+      "knowledge-base": ["youmind-web-clipper", "note-organizer"],
+      "multi-agent": [],
+      "system-admin": []
+    }
+  }
+}

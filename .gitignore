@@ -1,0 +1,13 @@
+node_modules/
+*.log
+*.sqlite
+.DS_Store
+.claude/
+/tmp/
+
+# Catalyst runtime data (generated on user's machine, not shipped)
+catalyst-data/
+catalyst-backups/
+catalyst-profile.json
+catalyst-weekly-history.json
+catalyst-proactive-history.json
